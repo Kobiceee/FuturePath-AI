@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Skills - FuturePath AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/751c6eb00d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>FuturePath AI</h1>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="assessment.html">Avaliação</a>
+                <a href="roadmap.html">Roteiro</a>
+                <a href="AIpage.html">Usar a AI</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="assessment-intro">
+            <h2>Mapeamento de Competências Humanas (Soft Skills)</h2>
+            <p>Em um mundo automatizado, habilidades como Criatividade, Pensamento Crítico e Colaboração são insubstituíveis. Responda com honestidade para que nossa IA possa traçar seu perfil e sugerir seu roteiro personalizado.</p>
+        </section>
+
+        <form id="assessment-form">
+            <section class="question-block">
+                <h3>1. Criatividade e Inovação: Você se depara com um problema sem solução óbvia. Sua primeira ação é:</h3>
+                <label><input type="radio" name="q1" value="3" required> Tentar abordagens completamente novas, "pensar fora da caixa" e prototipar.</label>
+                <label><input type="radio" name="q1" value="2"> Buscar soluções em livros ou na internet para adaptar métodos existentes.</label>
+                <label><input type="radio" name="q1" value="1"> Esperar que um colega encontre a solução ou que o problema se resolva.</label>
+            </section>
+            
+            <section class="question-block">
+                <h3>2. Pensamento Crítico e Análise: Ao ler uma notícia tecnológica ou uma estatística, você tende a:</h3>
+                <label><input type="radio" name="q2" value="3" required> Investigar a fonte, buscar dados de apoio e considerar vieses antes de tirar conclusões.</label>
+                <label><input type="radio" name="q2" value="2"> Aceitar a informação, mas questionar internamente sua aplicabilidade no seu contexto.</label>
+                <label><input type="radio" name="q2" value="1"> Compartilhar imediatamente com seus amigos, confiando na manchete.</label>
+            </section>
+
+            <section class="question-block">
+                <h3>3. Colaboração e Adaptabilidade: Em um projeto de grupo com mudanças inesperadas, qual é seu papel?</h3>
+                <label><input type="radio" name="q3" value="3" required> Promover a comunicação, garantir que todos participem e reorganizar o plano de forma ágil.</label>
+                <label><input type="radio" name="q3" value="2"> Fazer apenas a minha parte e comunicar ao líder que as mudanças afetaram meu cronograma.</label>
+                <label><input type="radio" name="q3" value="1"> Trabalhar sozinho na sua tarefa original, pois adaptação é perda de tempo.</label>
+            </section>
+            
+            <button type="button" class="btn-primary" onclick="calculateResults()">Ver Resultados do Mapeamento</button>
+        </form>
+
+        <div id="results-panel" class="results-panel">
+            <h3>Resultado da Avaliação Seu Perfil FuturePath</h3>
+            <p>Suas Caracteristicas finais em Soft Skills: <span id="final-score" style="font-weight: bold; font-size: 1.2em; color: #004c99;"></span>/9</p>
+            <p class="include-msg"></p>
+            <div class="btn-roteiro"><a href="roadmap.html" id="btn_roteiro" class="btn-primary disabled-link">Acessar Roteiro Personalizado</a></div>
+            
+        </div>
+        <div class="inserir_redes" style="display: none;"></div>
+        </div>
+
+    <footer class="rodape">
+        <div class="container">
+            <h1>FuturePath AI</h1>
+                
+      </div>
+      <div class="redes"><p>Quer saber mais sobre os programadores? Aqui esta nossas redes sociais!</p>
+            <a href="#" id="btn-in"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" id="btn-ig"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" id="btn-git"><i class="fa-brands fa-github"></i></a>
+      </div>
+      <div class="rodape-bottom">
+        <p>© 2025 <strong>FuturePath AI</strong> — Desenvolvido por Estudantes da FIAP — Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

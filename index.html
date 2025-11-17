@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FuturePath AI - Reinventando o Futuro do Trabalho</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/751c6eb00d.js" crossorigin="anonymous"></script>
+    </head>
+<body>
+    <header>
+        <div class="container">
+            <h1>FuturePath AI</h1>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="assessment.html">Avaliação</a>
+                <a href="roadmap.html">Roteiro</a>
+                <a href="AIpage.html">Usar a AI</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="hero">
+            <h2>Navegando a Transformação do Mercado de Trabalho</h2>
+            <p>O avanço disruptivo da Inteligência Artificial e da Automação exige mais do que adaptação; exige requalificação estratégica. O FuturePath AI é a sua bússola nessa jornada, transformando ameaças tecnológicas em oportunidades justas e inclusivas.</p>
+        </section>
+
+        <hr>
+
+        <section id="solucao">
+            <h2>Nossa Proposta de Valor</h2>
+            <article class="roadmap-item">
+                <h4>Foco na Transição Justa</h4>
+                <p>O FuturePath AI é uma plataforma de reskilling baseada em IA, gamificada e acessível. Nossa tecnologia mapeia habilidades latentes e cria um caminho de aprendizado personalizado, priorizando a inclusão produtiva de jovens e populações historicamente excluídas.</p>
+            </article>
+            
+            <article class="roadmap-item">
+                <h4>Inclusão e Mapeamento</h4>
+                <p>Use a simulação abaixo para entender como nossa plataforma inicia o processo de inclusão, focando em quem mais precisa de apoio na transição para a economia do futuro.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="simulacao-inclusao">
+            <h2>Simulação: Mapeamento Básico de Acesso</h2>
+            <div class="results-panel" style="display: block; border: 2px solid #00bcd4; background-color: #eaf8ff;">
+                <label for="idade" style="font-weight: 600;">Qual a sua idade?</label>
+                <input type="number" id="idade" min="14" placeholder="Insira sua idade" required>
+                
+                <label for="escolaridade" style="font-weight: 600;">Nível de Escolaridade Atual:</label>
+                <select id="escolaridade">
+                    <option value="fundamental">Ensino Fundamental</option>
+                    <option value="medio">Ensino Médio</option>
+                    <option value="superior">Ensino Superior/Técnico</option>
+                </select>
+                
+                <button class="btn-primary" onclick="checkInclusao()">Verificar Acesso ao Programa</button>
+                <p id="inclusao-message" style="margin-top: 20px; font-weight: bold;"></p>
+            </div>
+            
+            <a href="assessment.html" id="btn-map" class="btn-primary disabled-link" style="background-color: #004c99; margin-top: 30px;">Iniciar Mapeamento de Soft Skills</a>
+        </section>
+        
+        <div class="inserir_redes" style="display: none;"></div>  
+    </div>
+
+    
+
+    <footer class="rodape">
+        <div class="container">
+            <h1>FuturePath AI</h1>
+                
+      </div>
+      <div class="redes"><p>Quer saber mais sobre os programadores? Aqui esta nossas redes sociais!</p>
+            <a href="#" id="btn-in"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" id="btn-ig"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" id="btn-git"><i class="fa-brands fa-github"></i></a>
+      </div>
+      <div class="rodape-bottom">
+        <p>© 2025 <strong>FuturePath AI</strong> — Desenvolvido por Estudantes da FIAP — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
